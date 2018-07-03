@@ -3,4 +3,4 @@
 - [C# with VS Community](./C%23-with-Visual-Studio-Community)
 
 ### Challenges
-- [Working with Dropdowns](../Challenge:-Working-with-Dropdowns)
+- [Working with Dropdowns](./Challenge:-Working-with-Dropdowns)
