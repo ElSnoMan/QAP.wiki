@@ -9,10 +9,11 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 2. Download and install for the platform you're using
 
 ## Setup C#
-1. Open `VS Code`
-2. Open the `Extensions` tab (square icon on the left)
-3. Search "c#", hit `Enter`, and Install the first result displayed by Microsoft
-4. When complete, click `Reload` to finish the installation
+1. Install .NET Core by going to https://www.microsoft.com/net/learn/get-started/macos
+2. Open `VS Code`
+3. Open the `Extensions` tab (square icon on the left)
+4. Search "c#", hit `Enter`, and Install the first result displayed by Microsoft
+5. When complete, click `Reload` to finish the installation
 
 ## Setup Running Tests
 1. Open the `Extensions` tab
@@ -29,3 +30,19 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
     - If you know how to work with `Workspace Settings`, you can put it there instead
 6. Open the `Test Explorer` tab
 7. Once you have cloned this repo, you will see the tests displayed
+
+## Run the Tests
+There are two ways to run tests:
+1. Above each `Test Method`, you will see `Run Test` and `Debug Test`. Clicking this will run that test.
+2. Open the `Test Explorer` and click the Play button on the right of the suite or the test case to run the test(s)
+3. You can run `dotnet test` in the CLI as well, but you don't need to know this in order to get started
+
+## Run the Code
+If you have an executable app:
+1. Run it by pressing `F5`
+2. Run `dotnet run` in the CLI
+
+## More Resources
+1. https://code.visualstudio.com/docs/other/dotnet
+2. https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-mstest
+3. https://www.microsoft.com/net/learn/get-started/macos
