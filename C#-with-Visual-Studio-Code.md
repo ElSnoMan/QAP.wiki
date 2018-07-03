@@ -1,0 +1,14 @@
+## Overview
+Working with .NET Core can be done with most text editors, but this page will cover working with **Visual Studio Code** by Microsoft. This is a free, light-weight IDE that supports tons of languages and extensions. Although I would recommend Visual Studio Community for beginners, VS Code is a solid option that requires a little more setup and skill in the CLI.
+
+**NOTE: .NET Core works on Windows, Mac, or Linux machines.**
+
+## Installation
+Since VS Code is light-weight and highly extensible, getting it setup is rather easy!
+1. Go to https://code.visualstudio.com/download
+2. Download and install for the platform you're using
+
+## Setup
+You have many options here, but I'll go over the must-haves.
+1. Open VS Code
+2. Open the Extensions tab (square icon on the left)
