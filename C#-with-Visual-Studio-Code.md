@@ -1,5 +1,5 @@
 ## Overview
-Working with `.NET Core` can be done with most text editors, but this page will cover working with **Visual Studio Code** by Microsoft. This is a free, light-weight IDE that supports tons of languages and extensions. Although I would recommend `Visual Studio Community` for beginners, VS Code is a solid option that requires a little more setup and skill in the CLI.
+Working with `.NET Core` can be done with most text editors, but this page will cover working with **Visual Studio Code** by Microsoft. This is a free, light-weight IDE that supports tons of languages and extensions. Although I would recommend `Visual Studio Community` for beginners, VS Code is a solid option that requires a little more setup and skill in the Command Line (CLI).
 
 **NOTE: .NET Core works on Windows, Mac, or Linux machines.**
 
@@ -10,8 +10,8 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 
 ## Setup C#
 1. Install .NET Core by going to https://www.microsoft.com/net/learn/get-started/macos
-    - Run `dotnet --version` to make sure the installation has worked
-    - Run `dotnet help` to see everything you can do 
+    - `$ dotnet --version` to make sure the installation has worked
+    - `$ dotnet help` to see everything you can do 
 2. Open `VS Code`
 3. Open the `Extensions` tab (square icon on the left)
 4. Search "c#", hit `Enter`, and Install the first result displayed by Microsoft
@@ -37,12 +37,12 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 There are a few ways to run tests:
 1. Above each `Test Method`, you will see `Run Test` and `Debug Test`. Clicking this will run that test.
 2. Open the `Test Explorer` and click the Play button on the right of the suite or the test case to run the test(s)
-3. You can run `dotnet test` in the CLI as well, but you don't need to know this in order to get started
+3. You can run `$ dotnet test` in the CLI as well, but you don't need to know this in order to get started
 
 ## Run the Code
 If you have an executable app:
 1. Run it by pressing `F5`
-2. Run `dotnet run` in the CLI
+2. or `$ dotnet run`
 
 ## More Resources
 1. https://code.visualstudio.com/docs/other/dotnet
