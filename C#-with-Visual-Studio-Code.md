@@ -41,8 +41,9 @@ There are a few ways to run tests:
 
 ## Run the Code
 If you have an executable app:
-1. Run it by pressing `F5`
-2. or `$ dotnet run`
+1. Debug it by pressing `F5`
+2. Debug it by opening the `Debug` tab on the side menu (looks like a bug)
+2. Run normally using `$ dotnet run`
 
 ## More Resources
 1. https://code.visualstudio.com/docs/other/dotnet
