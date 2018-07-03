@@ -21,4 +21,7 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 4. Open up `Settings`
     - `Menu` > `Preferences` > `Settings`
     - or use the shortcut: `Command` + `,`
-5. 
+5. In your `User Settings`, add the following field:
+    - "dotnet-test-explorer.testProjectPath": "[path]"
+        - [path] is the path to your `Test Project`
+        - For this repo, I would replace [path] with `Users/Carlos/Projects/QAP/Demo`
