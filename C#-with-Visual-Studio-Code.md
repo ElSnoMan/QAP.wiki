@@ -10,6 +10,8 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 
 ## Setup C#
 1. Install .NET Core by going to https://www.microsoft.com/net/learn/get-started/macos
+    - Run `dotnet --version` to make sure the installation has worked
+    - Run `dotnet help` to see everything you can do 
 2. Open `VS Code`
 3. Open the `Extensions` tab (square icon on the left)
 4. Search "c#", hit `Enter`, and Install the first result displayed by Microsoft
