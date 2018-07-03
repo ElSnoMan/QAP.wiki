@@ -18,6 +18,7 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 1. Open the `Extensions` tab
 2. Search ".net core test explorer", hit `Enter`, and Install the first result by Jun Han
 3. When complete, click `Reload` to finish the installation
+    - You'll now see a "flask" on the side menu. This is the `Test Explorer`
 4. Open up `Settings`
     - `Menu` > `Preferences` > `Settings`
     - or use the shortcut: `Command` + `,`
@@ -25,3 +26,6 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
     - "dotnet-test-explorer.testProjectPath": "[path]"
         - [path] is the path to your `Test Project`
         - For this repo, I would replace [path] with `Users/Carlos/Projects/QAP/Demo`
+    - If you know how to work with `Workspace Settings`, you can put it there instead
+6. Open the `Test Explorer` tab
+7. Once you have cloned this repo, you will see the tests displayed
