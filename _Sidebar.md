@@ -1,2 +1,6 @@
-Challenges
-- #1 Select Element via Dropdown
+### Getting Started
+- C# with VS Code
+- C# with VS Community
+
+### Challenges
+- Working with Dropdowns
