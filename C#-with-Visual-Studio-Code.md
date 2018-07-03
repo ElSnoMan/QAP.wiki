@@ -32,7 +32,7 @@ Since VS Code is light-weight and highly extensible, getting it setup is rather 
 7. Once you have cloned this repo, you will see the tests displayed
 
 ## Run the Tests
-There are two ways to run tests:
+There are a few ways to run tests:
 1. Above each `Test Method`, you will see `Run Test` and `Debug Test`. Clicking this will run that test.
 2. Open the `Test Explorer` and click the Play button on the right of the suite or the test case to run the test(s)
 3. You can run `dotnet test` in the CLI as well, but you don't need to know this in order to get started
