@@ -1,19 +1,19 @@
 ## Overview
 C# is a **strongly-typed** language. That means that you must specify what `Type` or `Types` you are using at all times while working with values and objects.
 There are many more pros than cons because of this, but that is out of the scope of this document.
-Just know that because of knowing the types while coding, your IDE will be help you greatly and catch things in real-time!
+Just know that because of specifying the types while coding, your IDE will be help you greatly and catch things in real-time!
 
 Whether you are new to programming or new to C#, this document should help you with getting started after you have pulled out the code from this repo.
 The goal is to give a brief, but effective explanation of basic concepts in C# while also providing supporting examples.
 
 Each example will print something out to our "make-believe" Console/Terminal. Read over each example and try to figure out what it will print out before reading the answer below it.
 
-## Quick Tour of Types and Variables
+## Types and Variables
 C# is made up of two different Types: `Value` and `Reference`. (There are more _subtypes_ under each like `enum` and `interface`).
 We won't cover all of them, but we will cover the most common. You will most likely be familiar with these, so let's get right into some examples.
 
 
-1. Integer (`int`)
+### Integer (`int`)
 Pretty self-explanatory, but `int` represents a 32-bit whole number.
 
 ```C#
@@ -42,7 +42,7 @@ This is a bit of trick question. The `var` keyword can be used on the as the Typ
 In this case, the code will know that `firstNumber` is an `int` because `-2` _is_ an Integer! Also, `var sum = 1` :)
 
 
-2. Double (`double`)
+### Double (`double`)
 There are multiple **Floating Types**: `float`, `double`, and `decimal`. We'll quickly cover `double`, but feel free to read up on the other two as you continue your C# journey. These are great for working with decimals like percentages, money, or degrees! Technically, there is a _right_ floating type for each job, but we won't cover that here.
 
 ```C#
@@ -56,7 +56,7 @@ Console.WriteLine(total);
 `total` is most definitely a `double` and its value is `37.75`!
 
 
-3. Boolean (`bool`)
+### Boolean (`bool`)
 This is either `true` or `false`. It's that simple.
 
 ```C#
@@ -84,7 +84,7 @@ if (5 > 2)
 This time, we put an `expression` as the `if condition`. We can put anything as the condition as long as it **returns** a `bool` (true or false).
 
 
-4. String (`string`)
+### String (`string`)
 Strings are a series of zero or more characters. Like most things, this is best with an example:
 
 ```C#
@@ -124,11 +124,11 @@ Console.WriteLine(str);
 This "if condition" is the inverse. `!=` means `not equal to`. `!` is the `logical not` operator and basically means "is not". In this case, asking `if 5 is not equal to 5` would return false. That means it would print "". It would print an empty string! Feels bad man.
 
 
-5. Object (`object`)
+### Object (`object`)
 This is the `base class` of all other types. Everything in C# is ultimately an object. I won't cover it more in this document, but I want this to be something you see because it will be something that's very important. I've provided more links to read more if you'd like, but, for now, just know that everything in C# is an `object`. `int` is an object. `string` is an object. `bool` is an object. etc.
 
 
-6. Class (`class`)
+### Class (`class`)
 Classes are used to make your own custom objects! You can make as many as you want and how ever you want! Classes are the bread and butter of C# and what make it the Object-Oriented Programming (OOP) language it is. We could spend so much time on Classes, so once again, examples are king. We'll dabble enough so you can understand the gist of Classes, but please know that there is so much more to learn and I hope you are willing to ask questions, research, and practice!
 
 ```C#
@@ -189,7 +189,7 @@ For `p2`, we can use the `var` keyword because it's implied that it's a Person T
 The main point I want to illustrate is how we are now using our one Person class to create two people! Yes, they are both Person objects, but they are very different. In this case, p1.Age is greater than p2.Age, so "Ha! You're old" would be printed. Classes are super important to understand and are the bread and butter of the Page Object Model in UI Automation.
 
 
-7. Collections (Array, List, Queue, etc.)
+### Collections (Array, List, Queue, etc.)
 In C#, there are many types of collections and each has it's roles and uses. It's up to you to know which is the best for the job at hand, but starting out, we'll focus on the `array`. An Array is just a collection of elements of the type you specified. Doesn't sound so good that way, so as always, it's example time.
 
 ```C#
@@ -210,7 +210,7 @@ You've also now been introduced to the `foreach loop`. Let's read it: "For each 
 `num` - the name of the variable in the current iteration of the loop. Remember, `foreach` creates a loop. Think of this in your head for a sec. You've told the code to go through each number in the array of numbers. It will start on the left and move to the right. In the first iteration of the loop, `num = 1`. In the next iteration, `num = 3`. Then on and on until it has gone through each num in numbers.
 
 
-8. Null (`null`)
+### Null (`null`)
 Null means that the Type (value or reference types) has not been given a value. You will see this often, so it's good to be familiar with it. 
 
 ```C#
