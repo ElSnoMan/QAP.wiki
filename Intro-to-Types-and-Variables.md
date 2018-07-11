@@ -8,7 +8,7 @@ The goal is to give a brief, but effective explanation of basic concepts in C# w
 
 Each example will print something out to our "make-believe" Console/Terminal. Read over each example and try to figure out what it will print out before reading the answer below it.
 
-## Quick Tour of Types
+## Quick Tour of Types and Variables
 C# is made up of two different Types: `Value` and `Reference`. (There are more _subtypes_ under each like `enum` and `interface`).
 We won't cover all of them, but we will cover the most common. You will most likely be familiar with these, so let's get right into some examples.
 
