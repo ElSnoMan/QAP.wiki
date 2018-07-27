@@ -3,7 +3,7 @@
 - [C# with VS Community](./C%23-with-Visual-Studio-Community)
 
 ### C#
-- [Intro to Types and Variables](./Quick-Tour-of-Types)
+- [Intro to Types and Variables](./Intro-to-Types-and-Variables)
 
 ### Challenges
 - [Working with Dropdowns](./Challenge:-Working-with-Dropdowns)
