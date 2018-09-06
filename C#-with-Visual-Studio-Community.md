@@ -6,7 +6,7 @@ Working with `.NET Core` can be done with most text editors, but this page will 
 ## Installation
 1. Go to https://visualstudio.microsoft.com/downloads/
 2. Download and install for the platform you're using
-3. Run the Installation Wizard. Select the options you want to install (you can change this later)
+3. Run the Installation Wizard. Select the options you want to install (you can change this later), but make sure .NET Core is selected.
 4. Once installation is complete, you're all set!
 
 ## Setup C#
